@@ -28,7 +28,15 @@ uv run pytest
 - `src/adk_trailhead/tools/`: reusable tool functions for agents.
 - `src/adk_trailhead/agents/`: ADK agent definitions.
 - `tests/`: automated tests.
-- `openspec/changes/`: completed and in-progress specification changes.
+- `openspec/specs/`: current behavioral specifications.
+- `openspec/changes/`: active changes; completed change history is in `openspec/changes/archive/`.
+
+## Spec-Driven Workflow
+
+Plan behavior changes in OpenSpec before implementation. After implementation,
+validate the change, sync its capability specs into the main catalog, and archive
+the completed change. The main specifications in `openspec/specs/` describe the
+current behavior.
 
 ## Utility Agent
 

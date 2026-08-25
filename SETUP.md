@@ -30,16 +30,17 @@ uv run adk web src/adk_trailhead/agents/utility_agent --port 8000
 
 ## Git Credentials
 
-- No Git author name or email is configured at the system or global scope.
+- This repository uses the local Git identity `kkcherukuri <krishnakiranch@live.com>`.
 - Git Credential Manager `2.8.0` is configured as the credential helper.
 - Windows Credential Manager contains an existing credential for `git:https://github.com`.
 - Credential values were not read or displayed.
 
-Set the author identity for all local repositories:
+Set a different author identity for this repository:
 
 ```powershell
-git config --global user.name "Your Name"
-git config --global user.email "you@example.com"
+git config --local user.name "Your Name"
+git config --local user.email "you@example.com"
 ```
 
+The HTTPS `origin` remote is `https://github.com/kkcherukuri/adk-trailhead.git`.
 Update GitHub authentication by removing the `git:https://github.com` entry in Windows Credential Manager, then run `git fetch` or `git push` and complete the sign-in prompt from Git Credential Manager.

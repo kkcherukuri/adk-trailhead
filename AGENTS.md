@@ -10,8 +10,10 @@
 ## Changes
 
 - Keep tutorial examples small, runnable, and focused on one concept.
-- Update `README.md` when a user-facing workflow changes.
-- Use OpenSpec artifacts for planned behavior changes before implementation.
+- Keep `README.md`, `SETUP.md`, and relevant ADRs current when user-facing workflows, configuration, or documented project structure changes.
+- Treat `openspec/specs/` as the current behavioral source of truth.
+- For every planned behavior change, create or update an OpenSpec change with proposal, design, specifications, and tasks before implementation.
+- Validate completed changes with `openspec validate <change> --strict`, sync their capability specs into `openspec/specs/`, then archive them under `openspec/changes/archive/`.
 - Do not commit secrets, `.env` files, virtual environments, or generated caches.
 
 ## Validation
