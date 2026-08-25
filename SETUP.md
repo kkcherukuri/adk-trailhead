@@ -9,8 +9,10 @@
 - [x] Add GitHub Copilot guidance in `.github/copilot-instructions.md`.
 - [x] Initialize the local Git repository on branch `main`.
 - [x] Add Git exclusions for virtual environments, local secrets, and Python build artifacts.
+- [x] Add an ignored local environment file and a sanitized `.env.example` template.
 - [x] Add an ADR establishing Google ADK as the agent framework.
-- [ ] Add the Google ADK dependency and the first runnable tutorial agent.
+- [x] Add Google ADK, dotenv configuration support, and baseline test and lint tools.
+- [x] Add the first runnable ADK utility agent with calculator, temperature, weather, and city-time tools.
 - [x] Add the GitHub `origin` remote: `https://github.com/kkcherukuri/adk-trailhead.git`.
 - [x] Confirm the Git identity and credential configuration, and document how to change them.
 
@@ -18,7 +20,8 @@
 
 ```powershell
 uv sync
-uv run python main.py
+uv run adk run src/adk_trailhead/agents/utility_agent
+uv run adk run src/adk_trailhead/agents/utility_agent "What is 12 multiplied by 7?"
 ```
 
 ## Git Credentials
