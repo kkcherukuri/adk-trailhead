@@ -11,7 +11,7 @@
 - [x] Add Git exclusions for virtual environments, local secrets, and Python build artifacts.
 - [x] Add an ADR establishing Google ADK as the agent framework.
 - [ ] Add the Google ADK dependency and the first runnable tutorial agent.
-- [x] Add the GitHub `origin` remote: `git@github.com:kkcherukuri/adk-trailhead.git`.
+- [x] Add the GitHub `origin` remote: `https://github.com/kkcherukuri/adk-trailhead.git`.
 - [x] Confirm the Git identity and credential configuration, and document how to change them.
 
 ## Project Commands
