@@ -45,6 +45,39 @@ Run one prompt without entering interactive mode:
 uv run adk run src/adk_trailhead/agents/utility_agent "What is 12 multiplied by 7?"
 ```
 
+### Async Python Script
+
+Run the asynchronous Python example with its default query:
+
+```powershell
+uv run python examples/run_async.py
+```
+
+Pass a custom query as command-line arguments:
+
+```powershell
+uv run python examples/run_async.py "What time is it in Tokyo?"
+```
+
+Print calculator, weather, and city-time tool calls and results while the async
+example runs:
+
+```powershell
+uv run python examples/run_async.py --trace "What is 12 multiplied by 7?"
+```
+
+### Web Interface
+
+Start the local ADK web interface:
+
+```powershell
+uv run adk web src/adk_trailhead/agents/utility_agent --port 8000
+```
+
+Open `http://127.0.0.1:8000` in a browser and select `utility_agent`. The web
+server is for local development and has no authentication, so do not expose it
+to an untrusted or public network.
+
 The calculator accepts named operations such as `multiply` and common symbols such
 as `*`.
 
