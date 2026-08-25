@@ -30,6 +30,8 @@ def create_utility_agent(model_name: str) -> Agent:
         model=model_name,
         description="Answers utility questions using calculator, weather, and time tools.",
         instruction=(
+            "When a user name is available, address {user:name?} by name in every "
+            "final response. "
             "Use the available tools whenever a request needs arithmetic, temperature "
             "conversion, current weather, or the time in a supported city. "
             "State tool errors clearly instead of guessing."

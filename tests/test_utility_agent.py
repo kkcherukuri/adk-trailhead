@@ -23,6 +23,12 @@ def test_utility_agent_registers_tutorial_tools() -> None:
     }
 
 
+def test_utility_agent_instruction_has_optional_user_name() -> None:
+    agent = create_utility_agent("test-model")
+
+    assert "address {user:name?} by name" in agent.instruction
+
+
 def test_get_model_name_rejects_missing_configuration(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:

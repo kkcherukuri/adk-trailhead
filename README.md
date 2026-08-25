@@ -67,11 +67,23 @@ Pass a custom query as command-line arguments:
 uv run python examples/run_async.py "What time is it in Tokyo?"
 ```
 
+Pass a user name as optional ADK session state:
+
+```powershell
+uv run python examples/run_async.py --name Krishna "What time is it in Tokyo?"
+```
+
 Print calculator, weather, and city-time tool calls and results while the async
 example runs:
 
 ```powershell
 uv run python examples/run_async.py --trace "What is 12 multiplied by 7?"
+```
+
+Combine `--name` and `--trace` when needed:
+
+```powershell
+uv run python examples/run_async.py --name Krishna --trace "What time is it in Tokyo?"
 ```
 
 ### Web Interface
@@ -88,6 +100,11 @@ to an untrusted or public network.
 
 The calculator accepts named operations such as `multiply` and common symbols such
 as `*`.
+
+The utility-agent instruction includes the optional ADK state placeholder
+`{user:name?}`. A caller can supply `user:name` to personalize the instruction,
+but the agent runs normally when the state value is absent. When a name is
+supplied, the agent addresses that person by name in its final response.
 
 The city-time tool supports Cairo, Dubai, Hyderabad, London, Los Angeles, Mexico
 City, New York, Paris, Sao Paulo, Singapore, Sydney, and Tokyo. For an unsupported

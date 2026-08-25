@@ -24,7 +24,9 @@ uv run adk run src/adk_trailhead/agents/utility_agent
 uv run adk run src/adk_trailhead/agents/utility_agent "What is 12 multiplied by 7?"
 uv run python examples/run_async.py
 uv run python examples/run_async.py "What time is it in Tokyo?"
+uv run python examples/run_async.py --name Krishna "What time is it in Tokyo?"
 uv run python examples/run_async.py --trace "What is 12 multiplied by 7?"
+uv run python examples/run_async.py --name Krishna --trace "What time is it in Tokyo?"
 uv run adk web src/adk_trailhead/agents/utility_agent --port 8000
 ```
 
