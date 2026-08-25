@@ -1,0 +1,38 @@
+# Project Setup
+
+## Requested Work
+
+- [x] Scaffold a standalone Python application with `uv`.
+- [x] Create and validate the project virtual environment.
+- [x] Initialize OpenSpec for GitHub Copilot.
+- [x] Add repository guidance in `AGENTS.md`.
+- [x] Add GitHub Copilot guidance in `.github/copilot-instructions.md`.
+- [x] Initialize the local Git repository on branch `main`.
+- [x] Add Git exclusions for virtual environments, local secrets, and Python build artifacts.
+- [x] Add an ADR establishing Google ADK as the agent framework.
+- [ ] Add the Google ADK dependency and the first runnable tutorial agent.
+- [x] Add the GitHub `origin` remote: `git@github.com:kkcherukuri/adk-trailhead.git`.
+- [x] Confirm the Git identity and credential configuration, and document how to change them.
+
+## Project Commands
+
+```powershell
+uv sync
+uv run python main.py
+```
+
+## Git Credentials
+
+- No Git author name or email is configured at the system or global scope.
+- Git Credential Manager `2.8.0` is configured as the credential helper.
+- Windows Credential Manager contains an existing credential for `git:https://github.com`.
+- Credential values were not read or displayed.
+
+Set the author identity for all local repositories:
+
+```powershell
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+Update GitHub authentication by removing the `git:https://github.com` entry in Windows Credential Manager, then run `git fetch` or `git push` and complete the sign-in prompt from Git Credential Manager.
